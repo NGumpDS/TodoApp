@@ -1,5 +1,5 @@
-Gym gehen
-Arbeitsauftrag erledigen
-Einkaufen gehen
-Wäsche waschen
-Für die Prüfung lernen
+[hoch] Übung 4 abschließen
+[hoch] Für die Prüfung lernen
+[mittel] Einkaufen gehen
+[mittel] Wäsche waschen
+[niedrig] Wohnung putzen
