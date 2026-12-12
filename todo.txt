@@ -4,3 +4,4 @@
 [mittel] Wäsche waschen
 [niedrig] Wohnung putzen
 [niedrig] Fenster putzen
+[mittel] Neue Funktion: Aufgaben nach Datum sortieren
