@@ -4,3 +4,4 @@
 [mittel] Wäsche waschen
 [niedrig] Wohnung putzen
 [niedrig] Fenster putzen
+FEHLER: Diese Zeile gehört nicht in die Liste
