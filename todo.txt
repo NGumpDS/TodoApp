@@ -3,3 +3,4 @@
 [mittel] Einkaufen gehen
 [mittel] Wäsche waschen
 [niedrig] Wohnung putzen
+[niedrig] Fenster putzen
