@@ -7,3 +7,4 @@
 [mittel] Neue Funktion: Aufgaben nach Datum sortieren
 [mittel] Weihnachtsgeschenke besorgen
 [niedrig] Pflanzen gießen
+[hoch] Projektpräsentation vorbereiten
