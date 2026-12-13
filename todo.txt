@@ -8,3 +8,4 @@
 [mittel] Weihnachtsgeschenke besorgen
 [niedrig] Pflanzen gießen
 [hoch] Projektpräsentation vorbereiten
+[mittel] Folien gestalten
