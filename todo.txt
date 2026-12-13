@@ -6,3 +6,4 @@
 [niedrig] Fenster putzen
 [mittel] Neue Funktion: Aufgaben nach Datum sortieren
 [mittel] Weihnachtsgeschenke besorgen
+[niedrig] Pflanzen gießen
